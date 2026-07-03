@@ -4,5 +4,6 @@ I'm lazy and need to work on this but for now im just gonna add drawings I make 
 <img src="https://pbs.twimg.com/media/HLm18F2WsAI-c0A?format=jpg&name=small">
 <img src="https://pbs.twimg.com/media/HLiWzVSWAAA7oC1?format=jpg&name=small">
 <img src="https://pbs.twimg.com/media/HLgjoH9WsAAjNaE?format=jpg&name=small">
+<img src="https://images.artfight.net/character/mY4ziNxpLrgRg8YyxKDU2AZlyJdBKNKhEcb9OTjNSGhckqMR4Io6SlaKlwEu.png?t=1782949827&name=small">
 </body>
 ok bye
